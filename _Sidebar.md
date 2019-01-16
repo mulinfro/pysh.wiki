@@ -8,7 +8,7 @@
 * [ 函数式编程FP ]( https://github.com/mulinfro/pysh/wiki/函数式编程FP )
 * [ 管道pipe ]( https://github.com/mulinfro/pysh/wiki/管道pipe )
 * [ 内建函数库 ]( https://github.com/mulinfro/pysh/wiki/内建函数库 )
-* [ 惰性求值 ]( https://github.com/mulinfro/pysh/wiki/惰性求值 )
+* [ 惰性求值和迭代模式 ]( https://github.com/mulinfro/pysh/wiki/惰性求值和迭代模式 )
 
 ## More
 * [ 关键词和运算符列表 ]( https://github.com/mulinfro/pysh/wiki/关键词和运算符列表 )
