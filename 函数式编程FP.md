@@ -51,6 +51,7 @@ dirsMap(search_key, ls(".", "d" ))
 模式匹配适合做数据的展开，能清晰的描述一些用if else会很罗嗦的情况
 
 # 模式匹配语法      match_pattern => expr or block_expr
+```python
 case data_match(x,y)
     # 值匹配, 匹配Num, String, Bool, None等
     "hello", True => ”matched values"
@@ -67,13 +68,16 @@ case data_match(x,y)
     # 万能匹配； 放在最后面
     otherwise => {print("not matched"), None}
 end
-​
+
 # 模式匹配匿名函数
 # 两个关键词 caselambda or CL
 case x: { xa:int => print(xa), xs:str => 0, _ => -1}
 case x,y: { if x > y => x, otherwise => y}
+​```
+
 一个例子：将列表的奇数项和偶数项相加，如果最后一项是奇数列则保存
 
+```python
 lst = [1:99]
 ​
 # 递归的写法；由于没有尾递归优化，会栈溢出 
@@ -99,3 +103,4 @@ while(lst)
    ans.append(t[0])
    lst = t[1]
 end
+```
