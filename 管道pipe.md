@@ -15,7 +15,7 @@ IO重定向到文件：`&>, &>>`， 可迭代对象会自动按行保存，非st
 
 通过管道把不同函数组合起来
 
-```python
+```sh
 # 从每行都是一个json字符串的文件中解析出json，并选择["color","size"]两个字段，重新写入新的文件
 cat$"josn.log" | tojson |  colSel@["color","size"] &> "new_json.log"
  # 统计目录下所有py源文件中的函数定义的数量
